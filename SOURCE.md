@@ -196,3 +196,10 @@ real API/Console import and batch Deploy, authenticated database/PVC/route/brows
 checks, original-main preservation, manual remnant/empty-fixture cleanup and the
 UNREFERENCED metadata observation. This later execution does not rewrite the
 configuration-only checkpoint or claim a product cleanup fix/full green suite.
+
+## v0.6.0 changes — pr3s3nt/poc issue #118
+
+Synced `backend/template-sources/standard` from https://github.com/pr3s3nt/poc
+at commit `2f2b0cd23fc74e1f2624f6c0dce84df190687b82`: `backend-migrate` 1.3.0
+runs the migration as init container `migrate` (`patches/migrate.tpl`) instead
+of a Job (`resources/migrate.tpl` removed).
